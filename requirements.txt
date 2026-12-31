@@ -1,0 +1,6 @@
+torch
+numpy
+pandas
+matplotlib>=3.10
+scikit-learn
+jupyter

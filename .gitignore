@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+# dataset: download from Kaggle (one CSV is above GitHub's 100 MB limit)
+archive/
+# kept local
+report/
+project2.pdf
